@@ -10,6 +10,8 @@
 
 # Skills For Real Engineers
 
+本 Fork 提供[跨 Agent 工程协作 V1.0](./docs/collaboration/README.md)。使用项目内的本地任务文件在 Codex 和 WorkBuddy 之间交接，也可由单个 Agent 完成。
+
 [![skills.sh](https://skills.sh/b/mattpocock/skills)](https://skills.sh/mattpocock/skills)
 
 My agent skills that I use every day to do real engineering - not vibe coding.
@@ -229,6 +231,8 @@ Skills I use daily for code work.
 - **[retro](./skills/engineering/retro/SKILL.md)**: Suggest improvements to the coding agent's environment (navigation, automated checks, coding standards, steering files, tooling) after a session, most severe first.
 
 **Model-invoked**
+
+- **[agent-collaboration](./skills/engineering/agent-collaboration/SKILL.md)**: 生成可交接方案，执行、审查和交接本地任务。
 
 - **[prototype](./skills/engineering/prototype/SKILL.md)**: Build a throwaway prototype to answer a design question, either a single shareable HTML file for state/logic questions, or several radically different UI variations toggleable from one route.
 - **[diagnosing-bugs](./skills/engineering/diagnosing-bugs/SKILL.md)**: Disciplined diagnosis loop for hard bugs and performance regressions: build a feedback loop that goes red on this bug → minimise → hypothesise → instrument → fix → regression-test.

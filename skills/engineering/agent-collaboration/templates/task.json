@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "",
+  "title": "",
+  "type": "",
+  "complexity": null,
+  "model_tier": null,
+  "purpose": null,
+  "latest_progress": null,
+  "next_step": null,
+  "verifications": [],
+  "modes": [],
+  "status": "draft",
+  "revision": 1,
+  "plan_revision": 1,
+  "plan_after_revision": 1,
+  "created_at": "",
+  "updated_at": "",
+  "roles": {
+    "planner": null,
+    "executor": null,
+    "reviewer": null,
+    "coordinator": null
+  },
+  "execution": {
+    "owner": null,
+    "claim": null,
+    "claim_revision": null,
+    "branch": null,
+    "base_commit": null,
+    "last_head": null,
+    "plan_revision": null,
+    "started_at": null,
+    "claimed_at": null,
+    "initial_changes": []
+  },
+  "dependencies": [],
+  "artifacts": {
+    "requirement": null,
+    "analysis": null,
+    "design": null,
+    "checklist": null,
+    "progress": null,
+    "testing": null,
+    "review": null,
+    "handoff": null
+  },
+  "artifact_revisions": {},
+  "review_after_revision": null,
+  "blocker": null,
+  "history": []
+}

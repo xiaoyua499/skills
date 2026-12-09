@@ -19,6 +19,7 @@
     "productivity"
   ],
   "skills": [
+    "./skills/engineering/agent-collaboration",
     "./skills/engineering/ask-matt",
     "./skills/engineering/diagnosing-bugs",
     "./skills/engineering/grill-with-docs",

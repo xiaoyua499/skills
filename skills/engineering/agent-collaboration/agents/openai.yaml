@@ -1,0 +1,3 @@
+interface:
+  display_name: "跨 Agent 工程协作"
+  short_description: "生成开发方案，执行、审查和交接本地任务"

@@ -89,3 +89,7 @@ Check the changelog for a rename before assuming it is gone. `writing-great-skil
 `ask-matt` is a **standalone router** that sits over the whole set. It is never a step in a chain. It points into every chain, and the other docs pages link back to it so none of them has to redraw the graph. From here you most often land on [grill-with-docs](https://aihero.dev/skills-grill-with-docs), the head of the main flow, or [triage](https://aihero.dev/skills-triage), the on-ramp for work that arrived rather than work you started.
 
 It is a [secondary source](https://www.aihero.dev/ai-coding-dictionary/secondary-source) over the skills it describes. Where the router and a `SKILL.md` disagree, the `SKILL.md` is right.
+
+## 本 Fork 的本地协作
+
+需要可交接方案、TASK 编号或跨会话恢复时，可使用 `agent-collaboration`。它按现有原型或需求选择入口，任务和上下文仅在当前项目内接续。

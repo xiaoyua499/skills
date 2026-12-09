@@ -6,6 +6,8 @@ disable-model-invocation: true
 
 # Ask Matt
 
+在本 Fork 中，需要本地方案、TASK 编号、跨会话恢复或跨 Agent 协作时，使用 `agent-collaboration`。它沿用下面的工程方法，通过当前项目的 `.ai-workspace/` 管理任务和上下文。已有可实施的原型或规格时，从用户要求的阶段开始。
+
 You don't remember every skill, so ask.
 
 Before stating what a skill does or recommending a step be skipped, read that skill's SKILL.md: the summaries here are for orientation only.
